@@ -4,30 +4,38 @@
              x:Class="DataBinding.XamlElement.MainPage">
 
     <Grid RowDefinitions="auto,*"
-            Padding="24">
+            Padding="24"
+            RowSpacing="25">
 
         <Grid Grid.Row="0"
                 Grid.Column="0"
                 ColumnDefinitions="auto,*"
                 ColumnSpacing="8">
 
-            <Label Text="Escribe lo que piense"
+            <Label Text="Escribe lo que piensas: "
                     Grid.Row="0"
                     Grid.Column="0"
-                    VerticalOptions="Center"/>
+                    VerticalOptions="Center"
+                    FontSize="Medium"/>
+
             <Entry Grid.Row="0"
                     Grid.Column="1"
                     Background="LightGray"
-                    TextChanged="Entry_TextChanged_1"
-                    x:Name="TextEntry"/>
+                    TextColor="Black"
+                    x:Name="TextEntry"
+                    FontSize="Medium"/>
         </Grid>
-        <VerticalStackLayout Grid.Column="0"
+        <VerticalStackLayout
+                Grid.Column="0"
                 Grid.Row="1">
+
             <Label Text="Esto es lo q escribiste: "
-                VerticalOptions="Center"/>
-            <Label Text="Aqui se va a ver lo que escribiste: "
+                VerticalOptions="Center"
+                FontSize="Medium"/>
+
+            <Label Text="{Binding Source={x:Reference TextEntry},Path=Text}"
                     HorizontalOptions="Center"
-                    FontSize="Small"
+                    FontSize="Medium"
                     FontAttributes="Italic"
                     x:Name="EnteredTextLabel"/>
 
