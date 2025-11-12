@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBinding.DataObject", "D
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBinding.XamlElement", "DataBinding.XamlElement\DataBinding.XamlElement.csproj", "{1ED3AD24-6336-42C7-93B8-695F0FC5BBB0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBinding.Coleccion", "DataBinding.Coleccion\DataBinding.Coleccion.csproj", "{062BD90F-B046-48FB-BD4A-6C871BC58306}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{1ED3AD24-6336-42C7-93B8-695F0FC5BBB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1ED3AD24-6336-42C7-93B8-695F0FC5BBB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1ED3AD24-6336-42C7-93B8-695F0FC5BBB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{062BD90F-B046-48FB-BD4A-6C871BC58306}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{062BD90F-B046-48FB-BD4A-6C871BC58306}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{062BD90F-B046-48FB-BD4A-6C871BC58306}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{062BD90F-B046-48FB-BD4A-6C871BC58306}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
